@@ -1,0 +1,201 @@
+shop:
+    path: '/{_locale}/shop'
+    defaults:
+         _controller: 'Bolt\Controllers\Frontend::template'
+         template: 'shop'
+    requirements:
+        _locale:         'fr|en|jp'
+shop_how:
+    path: '/{_locale}/shop/how'
+    defaults:
+         _controller: 'Bolt\Controllers\Frontend::template'
+         template: 'shop_how'
+    requirements:
+        _locale:         'fr|en|jp'
+
+shop_categorie:
+    path: '/{_locale}/shop/c/{slug}'
+    defaults:
+        _controller: 'Bolt\Controllers\Frontend::taxonomy'
+        contenttypeslug: 'shop'
+        taxonomytype: 'categoriesshop'
+        _locale: fr
+    requirements:
+        taxonomytype: 'Bolt\Controllers\Routing::getAnyTaxonomyTypeRequirement'
+
+about:
+    path: '/{_locale}/a-propos'
+    defaults:
+         _controller: 'Bolt\Controllers\Frontend::template'
+         template: 'about'
+    requirements:
+        _locale:         'fr|en|jp'
+
+contact:
+    path: '/{_locale}/contact'
+    defaults:
+         _controller: 'Bolt\Controllers\Frontend::template'
+         template: 'contact'
+    requirements:
+        _locale:         'fr|en|jp'
+
+cloisonnes_listing:
+    path: '/{_locale}/cloisonnes'
+    defaults:
+        _controller: 'Bolt\Controllers\Frontend::listing'
+        _before: 'Fabienne\Controller::before'
+        contenttypeslug: 'cloisonnes'
+        artisans: 0
+    requirements:
+        _locale:         'fr|en|jp'
+
+cloisonnes_artisans_listing:
+    path: '/{_locale}/cloisonnes/artisans'
+    defaults:
+        _controller: 'Bolt\Controllers\Frontend::listing'
+        _before: 'Fabienne\Controller::before'
+        contenttypeslug: 'cloisonnes'
+        artisans: 1
+    requirements:
+        _locale:         'fr|en|jp'
+
+homepage:
+    path: '/{_locale}'
+    defaults:
+        _controller: 'Bolt\Controllers\Frontend::homepage'
+    requirements:
+        _locale:         'fr|en|jp'
+
+search:
+    path: '/search'
+    defaults:
+        _controller: 'Bolt\Controllers\Frontend::search'
+
+preview:
+    path: '/preview/{contenttypeslug}'
+    defaults:
+        _controller: 'Bolt\Controllers\Frontend::preview'
+    requirements:
+        contenttypeslug: 'Bolt\Controllers\Routing::getAnyContentTypeRequirement'
+
+contentlink:
+    path: '/{_locale}/{contenttypeslug}/{slug}'
+    defaults:
+        _controller: 'Bolt\Controllers\Frontend::record'
+        _before: 'Fabienne\Controller::before'
+    requirements:
+        contenttypeslug: 'Bolt\Controllers\Routing::getAnyContentTypeRequirement'
+        _locale:         'fr|en|jp'
+
+taxonomylink:
+    path: '/{taxonomytype}/{slug}'
+    defaults:
+        _controller: 'Bolt\Controllers\Frontend::taxonomy'
+    requirements:
+        taxonomytype: 'Bolt\Controllers\Routing::getAnyTaxonomyTypeRequirement'
+
+contentlisting:
+    path: '/{_locale}/{contenttypeslug}'
+    defaults:
+        _controller: 'Bolt\Controllers\Frontend::listing'
+        _before: 'Fabienne\Controller::before'
+    requirements:
+        contenttypeslug: 'Bolt\Controllers\Routing::getPluralContentTypeRequirement'
+        _locale:         'fr|en|jp'
+
+# ------------------------------------------------------------------------------
+# Place your own routes here, that have a LOWER priority than the default routes.
+
+
+
+# ------------------------------------------------------------------------------
+# Routes examples:
+
+# Example to route old '.html' pages to pages genereated by bolt.
+
+# oldpages:
+#     path: '/{slug}.html'
+#     defaults:
+#         _controller: 'Bolt\Controllers\Frontend::record'
+#         contenttypeslug: 'page'
+#     requirements:
+#         slug: '[a-z0-9-_]+'
+
+
+# Example route with a host requirement
+
+# example:
+#     path: '/example'
+#     defaults:
+#         _controller: 'Bolt\Controllers\Frontend::record'
+#         contenttypeslug: 'page'
+#         slug: 'example'
+#     host: 'www.mydomain.org'
+
+
+# Example override for a specific contenttype
+
+# pagebinding:
+#     path: '/{slug}'
+#     defaults:
+#         _controller: 'Bolt\Controllers\Frontend::record'
+#         contenttypeslug: 'page'
+#     contenttype: pages
+
+
+
+# Example single record override
+
+# aboutbinding:
+#     path: '/about'
+#     defaults:
+#         _controller: 'Bolt\Controllers\Frontend::record'
+#         contenttypeslug: 'page'
+#         slug: 'about'
+#     recordslug: 'page/about'
+
+
+
+# Example: Use the following to add a route for contenttypes in your URL scheme. In this example we
+# add routing for the 'chapter' taxonomy, so we can link to /meta/lorum-ipsum or /main/foo-bar.
+# note that the 'showcase' in the defaults and requirements determine the fallback, for when
+# no option is specified in a specifid record. Basically, this makes the route respond to the
+# default route /showcase/foo-bar as well.
+
+# chapterbinding:
+#     path: '/{chapters}/{slug}'
+#     defaults:
+#         _controller: 'Bolt\Controllers\Frontend::record'
+#         contenttypeslug: 'showcases'
+#         chapters: 'showcase'
+#     requirements:
+#         chapters: [ 'Bolt\Controllers\Routing::getTaxonomyRequirement', ['chapters', 'showcase'] ]
+#     contenttype: showcases
+
+# categorybinding:
+#     path: '/{categories}/{slug}'
+#     defaults:
+#         _controller: 'Bolt\Controllers\Frontend::record'
+#         contenttypeslug: 'showcases'
+#         categories': 'none'
+#     requirements:
+#         categories: [ 'Bolt\Controllers\Routing::getTaxonomyRequirement', ['categories', 'none'] ]
+#     contenttype: showcases
+
+
+# Supported internal defaults are:
+#  _controller   the controller class::method to be called
+#  _before       the before to call, if non-existent the 'before()' of the controller will be called
+#  _after        the after to call, if non-existent the 'after()' of the controller will be called
+#
+# Both _before and _after support a shortcut notation which re-uses the controller class: '::before'
+
+
+# Example: rendering a "static" template from the current theme with no associated record/content.
+# Note that you can still load and render content from within the template.
+
+# templatebinding:
+#     path: '/static-page/'
+#     defaults:
+#         _controller: 'Bolt\Controllers\Frontend::template'
+#         template: 'static-page'

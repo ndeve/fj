@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="{{ htmllang() }}">
+<head>
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+        {%- if record.title is defined -%}
+            {{ record.title|striptags }}
+        {%- elseif contenttype is defined -%}
+            {{ __('contenttypes.'~ ct ~'.seo.title') }}
+        {%- elseif seo.title is defined %}
+            {{ __(seo.title) }}
+        {%- else -%}
+            {{ app.config.get('general/sitename') }}
+        {%- endif -%}
+    </title>
+
+    <meta name="description" content="
+    {%- if record.title is defined -%}
+        {{ record.title|striptags }}
+    {%- elseif contenttype is defined -%}
+        {{- __('contenttypes.'~ ct ~'.seo.description') -}}
+    {%- endif -%}
+    "/>
+
+    <link rel="shortcut icon" href="favicon.ico"/>
+    <link href='https://fonts.googleapis.com/css?family=Lato:400,300' rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" href="{{ paths.theme }}css/style.css" type="text/css" />
+
+    {% if diapo %}
+    <link href="{{ paths.theme }}javascripts/owl-carousel/owl.carousel.css" rel="stylesheet"/>
+    <link href="{{ paths.theme }}javascripts/owl-carousel/owl.theme.css" rel="stylesheet"/>
+    <link href="{{ paths.theme }}javascripts/owl-carousel/owl.transitions.css" rel="stylesheet"/>
+    {% endif %}
+
+</head>
+<body>
+
+<div id="page">
+    <header>
+        <a href="/{{ app.request.locale }}">fabienne jouvin<span></span></a>
+
+        <ul id="menu">
+            {{ menu('main_'~app.request.locale, 'include/menu.twig') }}
+        </ul>
+    </header>
+
+    <div id="content"{% if class_content %} class="{{ class_content }}"{% endif %}>

@@ -1,0 +1,51 @@
+{% set ct = app.request.attributes.get('contenttypeslug') %}
+{% set title = 'title_'~app.request.locale %}
+{% set description = 'description_'~app.request.locale %}
+
+
+{% include 'include/header.twig'  with {'diapo': '1', 'ct':ct} %}
+
+<div class="summary">
+
+
+    {% if record is defined %}
+
+        {% if record[description] is defined and record[description] is not empty %}
+            {{ record[description] }}
+        {% endif %}
+
+    {% endif %}
+
+</div>
+
+<div id="picture">
+
+    {% if record.image is defined and record.image is not empty %}
+        <div class="owl-carousel">
+            <div><img src="{{ imageinfo(record.image).url }}" alt="{{ record.title }}" /></div>
+            <div><img src="http://fabiennejouvin.com/test/files/2015-12/fabiennejouvincarnetsdevoyage2.jpg" alt="" /></div>
+        </div>
+    {% endif %}
+
+</div>
+
+<script src="{{ paths.theme }}javascripts/jquery-1.9.1.min.js"></script>
+<script src="{{ paths.theme }}javascripts/owl-carousel/owl.carousel.js"></script>
+<script>
+$(document).ready(function () {
+    $('.owl-carousel').owlCarousel(
+            {
+                autoPlay : 3000,
+                stopOnHover : true,
+                navigation:false,
+                paginationSpeed : 2000,
+                goToFirstSpeed : 2000,
+                singleItem : true,
+                autoHeight : true,
+                lazyEffect : "fade",
+                transitionStyle:"fade"
+            });
+});
+</script>
+
+{% include 'include/footer.twig' %}

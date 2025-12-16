@@ -1,0 +1,15 @@
+{% setcontent about = 'page/7' %}
+{% set description = 'description_'~app.request.locale %}
+
+{% set seo = { 'title' : __('contenttypes.shop.how') } %}
+
+{% include 'include/header.twig' with {'class_content': 'about'} %}
+
+<div class="content">
+    <div>
+        <h2>{{ __('contenttypes.shop.how') }}</h2>
+        {{ about[description] }}
+    </div>
+</div>
+
+{% include 'include/footer.twig' %}

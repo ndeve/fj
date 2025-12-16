@@ -1,0 +1,461 @@
+home:
+    name: Image Accueil
+    slug: image_accueil
+    singular_name: Image accueil
+    singular_slug: image_accueil
+    fields:
+        url:
+            type: text
+            label: Lien
+        image:
+            type: image
+            extensions: [ gif, jpg, png ]
+        sort_num:
+            label: Ordre
+            type: integer
+            group: meta
+    show_on_dashboard: true
+    default_status: publish
+    searchable: true
+    default_status: publish
+    sort: sort_num
+
+cloisonnes:
+    name: Cloisonnés
+    slug: cloisonnes
+    singular_name: Cloisonné
+    singular_slug: cloisonnes
+    fields:
+        title_fr:
+            type: text
+            label: Titre
+            required: true
+            group: General
+        description_fr:
+            label: Description
+            type: html
+        image:
+            type: image
+            extensions: [ gif, jpg, png ]
+        title_en:
+            type: text
+            label: Titre
+            group: English
+        description_en:
+            label: Description
+            type: html
+        title_jp:
+            type: text
+            label: Titre
+            group: Japanese
+        description_jp:
+            label: Description
+            type: html
+        slug:
+            type: slug
+            uses: [ title_fr ]
+            group: meta
+        sort_num:
+            label: Ordre
+            type: integer
+            group: meta
+        artisans:
+            type: checkbox
+            label: Artisans
+    show_on_dashboard: true
+    default_status: publish
+    searchable: true
+    listing_template: listing_diapo.twig
+    listing_records: 100
+    default_status: publish
+    sort: sort_num
+
+catalogues:
+    name: catalogues
+    slug: catalogues
+    singular_name: Catalogue
+    singular_slug: catalogue
+    fields:
+        title_fr:
+            type: text
+            label: Titre
+            required: true
+            group: General
+        description_fr:
+            label: Description
+            type: html
+        image:
+            type: image
+            extensions: [ gif, jpg, png ]
+        title_en:
+            type: text
+            label: Titre
+            group: English
+        description_en:
+            label: Description
+            type: html
+        title_jp:
+            type: text
+            label: Titre
+            group: Japanese
+        description_jp:
+            label: Description
+            type: html
+        slug:
+            type: slug
+            uses: [ title_fr ]
+            group: meta
+        sort_num:
+            label: Ordre
+            type: integer
+            group: meta
+    show_on_dashboard: true
+    default_status: publish
+    searchable: true
+    listing_template: listing_diapo.twig
+    listing_records: 100
+    default_status: publish
+    sort: sort_num
+
+presse:
+    name: Presse
+    slug: press
+    singular_name: Presse
+    singular_slug: press
+    fields:
+        title_fr:
+            type: text
+            label: Titre
+            required: true
+            group: General
+        description_fr:
+            label: Description
+            type: html
+        image:
+            type: image
+            extensions: [ gif, jpg, png ]
+        title_en:
+            type: text
+            label: Titre
+            group: English
+        description_en:
+            label: Description
+            type: html
+        title_jp:
+            type: text
+            label: Titre
+            group: Japanese
+        description_jp:
+            label: Description
+            type: html
+        slug:
+            type: slug
+            uses: [ title_fr ]
+            group: meta
+        sort_num:
+            label: Ordre
+            type: integer
+            group: meta
+    show_on_dashboard: true
+    default_status: publish
+    searchable: true
+    listing_template: listing_diapo.twig
+    listing_records: 100
+    default_status: publish
+    sort: sort_num
+
+pieces_uniques:
+    name: Pièces uniques
+    slug: pieces-uniques
+    singular_name: Pièce unique
+    singular_slug: pieces-uniques
+    fields:
+        title_fr:
+            type: text
+            class: large
+            required: true
+            label: Titre
+            group: General
+        description_fr:
+            label: Description
+            type: html
+        image:
+            type: image
+            extensions: [ gif, jpg, png ]
+        title_en:
+            type: text
+            label: Titre
+            group: English
+        description_en:
+            label: Description
+            type: html
+        title_jp:
+            type: text
+            label: Titre
+            group: Japanese
+        description_jp:
+            label: Description
+            type: html
+        sort_num:
+            label: Ordre
+            type: integer
+            group: meta
+        slug:
+            type: slug
+            uses: [ title_fr ]
+            group: meta
+    show_on_dashboard: true
+    default_status: publish
+    searchable: true
+    listing_template: listing_diapo.twig
+    listing_records: 100
+    default_status: publish
+    sort: sort_num
+
+editions:
+    name: Editions
+    slug: editions
+    singular_name: Edition
+    singular_slug: editions
+    fields:
+        title_fr:
+            type: text
+            class: large
+            required: true
+            label: Titre
+            group: General
+        description_fr:
+            label: Description
+            type: html
+        image:
+            type: image
+            extensions: [ gif, jpg, png ]
+        title_en:
+            type: text
+            label: Titre
+            group: English
+        description_en:
+            label: Description
+            type: html
+        title_jp:
+            type: text
+            label: Titre
+            group: Japanese
+        description_jp:
+            label: Description
+            type: html
+        sort_num:
+            label: Ordre
+            type: integer
+            group: meta
+        slug:
+            type: slug
+            uses: [ title_fr ]
+            group: meta
+    show_on_dashboard: true
+    default_status: publish
+    searchable: true
+    listing_template: listing_diapo.twig
+    listing_records: 100
+    default_status: publish
+    sort: sort_num
+
+carnets_voyage:
+    name: Carnets de voyage
+    slug: carnets-voyage
+    singular_name: Carnet de voyage
+    singular_slug: carnets-voyage
+    fields:
+        title_fr:
+            type: text
+            required: true
+            label: Titre
+            group: General
+        description_fr:
+            label: Description
+            type: html
+        image:
+            type: image
+            extensions: [ gif, jpg, png ]
+        title_en:
+            type: text
+            label: Titre
+            group: English
+        description_en:
+            label: Description
+            type: html
+        title_jp:
+            type: text
+            label: Titre
+            group: Japanese
+        description_jp:
+            label: Description
+            type: html
+        sort_num:
+            label: Ordre
+            type: integer
+            group: meta
+        slug:
+            type: slug
+            uses: [ title_fr ]
+            group: meta
+    show_on_dashboard: true
+    default_status: publish
+    searchable: true
+    listing_template: listing_diapo.twig
+    listing_records: 100
+    default_status: publish
+    sort: sort_num
+
+correspondances:
+    name: Correspondances
+    slug: correspondances
+    singular_name: Correspondance
+    singular_slug: correspondances
+    fields:
+        title_fr:
+            type: text
+            class: large
+            required: true
+            label: Titre
+            group: General
+        description_fr:
+            label: Description
+            type: html
+        image:
+            type: image
+            extensions: [ gif, jpg, png ]
+        title_en:
+            type: text
+            label: Titre
+            group: English
+        description_en:
+            label: Description
+            type: html
+        title_jp:
+            type: text
+            label: Titre
+            group: Japanese
+        description_jp:
+            label: Description
+            type: html
+        sort_num:
+            label: Ordre
+            type: integer
+            group: meta
+        slug:
+            type: slug
+            uses: [ title_fr ]
+            group: meta
+    show_on_dashboard: true
+    default_status: publish
+    searchable: true
+    listing_template: listing_diapo.twig
+    listing_records: 100
+    default_status: publish
+    sort: sort_num
+
+products:
+    name: Produits
+    slug: shop
+    singular_name: Produit
+    singular_slug: shop
+    fields:
+        title_fr:
+            type: text
+            required: true
+            label: Titre
+            group: General
+        description_fr:
+            label: Description
+            type: html
+        image:
+            type: image
+            extensions: [ gif, jpg, png ]
+            label: Image (détail)
+        image_2:
+            type: image
+            extensions: [ gif, jpg, png ]
+            label: Image (Grande)
+        image_3:
+            type: image
+            extensions: [ gif, jpg, png ]
+            label: Image (Miniature)
+        stock:
+            type: checkbox
+            label: En stock
+        price:
+            type: float
+            label: Prix
+        diameter:
+            type: float
+            label: Diamètre
+        height:
+            type: float
+            label: Hauteur
+        title_en:
+            type: text
+            label: Titre
+            group: English
+        description_en:
+            label: Description
+            type: html
+        title_jp:
+            type: text
+            label: Titre
+            group: Japanese
+        description_jp:
+            label: Description
+            type: html
+        slug:
+            type: slug
+            uses: [ title_fr ]
+            group: meta
+    taxonomy: [ categoriesshop ]
+    listing_template: listing_shop.twig
+    record_template: record_shop.twig
+    show_on_dashboard: true
+    default_status: publish
+    searchable: true
+    listing_records: 100
+    default_status: publish
+    sort: id
+    recordsperpage: 100
+
+# Entries can be used for things like 'news' or 'blogpostings'. They have a 'teaser',
+# which can be used for a short blurb on listing-pages, allowing visitors to
+# click-through to the rest of the entry. It also has fields for an image and an
+# optional video.
+# A relation is defined to the pages contenttype. This way you can refer to a page
+# from your news-item.
+# This contenttype defines 'categories' and 'tags' as taxonomies, allowing the
+# editor to use both to categorize a specific entry.
+# The 'sort' is set to '-datepublish', which means that newer entries will be
+# shown above older entries.
+
+pages:
+    name: Pages
+    singular_name: Page
+    fields:
+        title:
+            type: text
+            class: large
+            group: content
+        image:
+            type: image
+        description_fr:
+            label: Description
+            type: html
+        description_en:
+            label: Description
+            type: html
+            group: English
+        description_jp:
+            label: Description
+            type: html
+            group: Japanese
+        slug:
+            type: slug
+            uses: title
+            group: meta
+    recordsperpage: 100

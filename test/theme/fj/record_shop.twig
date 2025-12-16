@@ -1,0 +1,70 @@
+{% include 'include/header.twig' with {'class_content': 'shop_item'} %}
+
+{% set title = 'title_'~app.request.locale %}
+{% set description = 'description_'~app.request.locale %}
+
+{% if record.image %}
+    <div class="picture">
+        <img src="{{ imageinfo(record.image).url }}" alt="{{ record.title }}" />
+    </div>
+{% endif %}
+
+{% if record.image_2 %}
+    <div class="picture_2">
+        <img src="{{ imageinfo(record.image_2).url }}" />
+    </div>
+{% endif %}
+
+<div class="description">
+    <h1>{% if record[title] != '' %}{{ record[title] }}{% else %}{{ record.title }}{% endif %}</h1>
+
+    <div class="text">{% if record[description] != '' %}{{ record[description] }}{% else %}{{ record.description_fr }}{% endif %}</div>
+
+    {% if record.diameter or record.height %}
+        <div class="dimension">
+            {% if record.diameter %}
+                {{ __('Diamètre') }} {{ record.diameter }} cm
+            {% endif %}
+
+            {% if record.height %}
+                {% if record.diameter %}x{% endif %}
+                {{ __('Hauteur') }} {{ record.height }} cm
+            {% endif %}
+
+        </div>
+    {% endif %}
+
+    {% if record.price %}
+        <div class="price">
+            {{ __('Prix public') }} : {{ record.price }} €
+        </div>
+    {% endif %}
+</div>
+
+<div class="clearfix"></div>
+
+<div class="shop more">
+
+    <h2>Et aussi</h2>
+    {% setcontent products = 'shop' where { categories: record.taxonomy.categories_shop } limit 10 order random %}
+
+    {% for record in products %}
+
+        <a href="{{ record.link }}" class="item {% if record.stock == 0 %} nostock{% endif %}">
+            <div>
+                {% if record.image_3 %}
+                    <img src="{{ thumbnail(record.image_3, 100, 100) }}" alt="{{ record.title }}" />
+                {% elseif record.image  %}
+                    <img src="{{ thumbnail(record.image, 100, 100) }}" alt="{{ record.title }}" />
+                {% endif %}
+                <span class="caption">{{ record.title }} <i>{{ record.price }} €</i></span>
+            </div>
+        </a>
+
+    {% else %}
+
+    {% endfor %}
+
+</div>
+
+{% include 'include/footer.twig' %}

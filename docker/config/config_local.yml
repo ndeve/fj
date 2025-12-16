@@ -1,0 +1,8 @@
+database:
+    driver: mysql
+    host: db
+    username: bolt
+    password: bolt
+    databasename: bolt
+
+debug: true

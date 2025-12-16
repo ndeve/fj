@@ -1,0 +1,333 @@
+# app/resources/translations/fr_FR/contenttypes.fr_FR.yml – generated on 2015-12-21 15:56:58 Europe/Paris
+
+# Warning: Translations are in the process of being moved to a new keyword-based translation
+#          at the moment. This is an ongoing process. Translations currently in the 
+#          repository are automatically mapped to the new scheme. Be aware that there 
+#          can be a race condition between that process and your PR so that it's 
+#          eventually necessary to remap your translations. If you're planning on 
+#          updating your translations, it's best to ask on IRC to time your contribution
+#          in order to prevent merge conflicts.
+
+#  74 unused messages
+#  no untranslated messages
+# 164 untranslated keyword based messages
+#  no translations
+#  80 keyword based translations
+
+#--- 74 unused messages -------------------------------------------------------
+
+"contenttypes.entries.text.error-saving": "Une erreur est survenue lors de l'enregistrement du billet"
+"contenttypes.pages.description": "Le type de contenu **Pages** est particulièrement recommandé pour les contenus 'statiques' de votre site comme une page 'A propos', 'Nous contacter' ou 'Mentions légales'. La définition de ce type de contenu est stockée dans le fichier `contenttypes.yml` situé dans le répertoire `app/config/`. Ce fichier peut être modifié manuellement ou par l'élément 'Configuration'  » 'Types de contenu' dans le menu latéral."
+"contenttypes.pages.group.content": "Contenu"
+"contenttypes.pages.name.plural": "Pages"
+"contenttypes.pages.name.singular": "Page"
+"contenttypes.pages.text.actions-all": "Actions pour les pages"
+"contenttypes.pages.text.actions-one": "Actions"
+"contenttypes.pages.text.created": "La page a été créée."
+"contenttypes.pages.text.delete": "Supprimer la page"
+"contenttypes.pages.text.duplicate": "Dupliquer la page"
+"contenttypes.pages.text.duplicated-finalize": "La page a été dupliquée. Cliquer sur 'Enregistrer' pour finir."
+"contenttypes.pages.text.edit": "Modifier la page"
+"contenttypes.pages.text.error-saving": "Une erreur est survenue lors de l'enregistrement de cette page."
+"contenttypes.pages.text.invalid-field": "Impossible de définir le champ %field% pour la page : champ invalide"
+"contenttypes.pages.text.last-modified": "Dernières pages modifiées"
+"contenttypes.pages.text.new": "Nouvelle page"
+"contenttypes.pages.text.no-latest": "Aucune page"
+"contenttypes.pages.text.no-proper-type": "Dans le type de contenu 'Page', le champ '%field%' a pour type '%type%' qui n'est pas un type de champ autorisé. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.pages.text.no-recent": "Aucune page récente"
+"contenttypes.pages.text.none-available": "Aucune page disponible"
+"contenttypes.pages.text.not-existing": "La page que vous recherchez n'existe pas. Elle a été soit supprimée soit n'a jamais existé."
+"contenttypes.pages.text.not-saved-yet": "Cette page n'a pas encore été enregistrée."
+"contenttypes.pages.text.overview": "Aperçu des pages"
+"contenttypes.pages.text.publish": "Publier la page"
+"contenttypes.pages.text.recent": "Pages récentes"
+"contenttypes.pages.text.recent-changes-one": "Changements récents sur cette page"
+"contenttypes.pages.text.recently-edited": "Dernières pages modifiées"
+"contenttypes.pages.text.reserved-name": "Le champ '%field' est défini pour le type de contenu 'Page' : ce nom est réservé par le système. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.pages.text.save": "Enregistrer"
+"contenttypes.pages.text.saved-changes": "Les modifications de cette page ont été enregistrées."
+"contenttypes.pages.text.saved-new": "La nouvelle page a été enregistrée."
+"contenttypes.pages.text.saving-impossible": "Impossible d'enregistrer la page."
+"contenttypes.pages.text.show-more": "Plus de pages"
+"contenttypes.pages.text.view": "Afficher les pages"
+"contenttypes.pages.text.wrong-use-field": "Dans le type de contenu 'Page', le champ '%field%' référence le champ '%uses%' qui n'existe pas. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+# Cloisonnés #
+"contenttypes.cloisonnes.seo.title": "Cloisonnés de Fabienne Jouvin"
+"contenttypes.cloisonnes.seo.description": "Fabienne Jouvin designer dessine des collections de cloisonnés pour Asiatides qui l'invite dans ses ateliers"
+# Pièces-uniques #
+"contenttypes.pieces-uniques.seo.title": "Pièces uniques de Fabienne Jouvin designer"
+"contenttypes.pieces-uniques.seo.description": "Fabienne Jouvin designer peint des pièces uniques pour des galeries de Paris et Tokyo, et sur commande"
+# Editions #
+"contenttypes.editions.seo.title": "Editions de Fabienne Jouvin designer"
+"contenttypes.editions.seo.description": "Fabienne Jouvin designer dessine des collections de cloisonnés, porcelaine, verre et tissus diffusées par de grands éditeurs à travers le monde"
+# Carnets de voyage #
+"contenttypes.carnets-voyage.seo.title": "Carnets de voyage de Fabienne Jouvin"
+"contenttypes.carnets-voyage.seo.description": "Fabienne Jouvin designer dessine des collections inspirées de ses carnets de voyage."
+# Correspondances #
+"contenttypes.correspondances.seo.title": "Correspondance de Fabienne Jouvin"
+"contenttypes.correspondances.seo.description": "Fabienne Jouvin designer expose sa correspondance, cartes et timbres. Correspondance personnalisée sur commande"
+# Boutique #
+"contenttypes.shop.seo.title": "Boutique de Fabienne Jouvin"
+"contenttypes.shop.seo.description": ""
+
+#--- 164 untranslated keyword based messages ----------------------------------
+
+"contenttypes.carnetsvoyage.description": #
+"contenttypes.carnetsvoyage.group.english": #
+"contenttypes.carnetsvoyage.group.general": #
+"contenttypes.carnetsvoyage.group.meta": #
+"contenttypes.cloisonnes.description": #
+"contenttypes.cloisonnes.group.english": #
+"contenttypes.cloisonnes.group.general": #
+"contenttypes.cloisonnes.group.meta": #
+"contenttypes.cloisonnes.text.none-available": # "Aucun(e) Cloisonné disponible"
+"contenttypes.cloisonnes.text.not-existing": # "Le/la Cloisonné que vous recherchez n'existe pas. Il/elle a été soit supprimé(e) soit n'a jamais existé."
+"contenttypes.cloisonnes.text.not-saved-yet": # "Ce(tte) Cloisonné n'a pas encore été enregistré(e)."
+"contenttypes.cloisonnes.text.overview": # "Vue d'ensemble des Cloisonnés"
+"contenttypes.cloisonnes.text.publish": # "Publier le/la Cloisonné"
+"contenttypes.cloisonnes.text.recent": # "Cloisonnés récent(e)s"
+"contenttypes.cloisonnes.text.recent-changes-one": # "Changements récents sur ce(tte) Cloisonné"
+"contenttypes.cloisonnes.text.recently-edited": # "Derniers Cloisonnés modifiés"
+"contenttypes.cloisonnes.text.reserved-name": # "Le champ '%field' est défini pour le type de contenu 'Cloisonné' : ce nom est réservé par le système. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.cloisonnes.text.save": # "Enregistrer le/la Cloisonné"
+"contenttypes.cloisonnes.text.saved-changes": # "Les modifications de ce(tte) Cloisonné ont été enregistrées."
+"contenttypes.cloisonnes.text.saved-new": # "Le nouveau/la nouvelle Cloisonné a été enregistré(e)."
+"contenttypes.cloisonnes.text.saving-impossible": # "Impossible d'enregistrer le/la Cloisonné."
+"contenttypes.cloisonnes.text.show-more": # "Plus de Cloisonnés"
+"contenttypes.cloisonnes.text.view": # "Afficher les Cloisonnés"
+"contenttypes.cloisonnes.text.wrong-use-field": # "Dans le type de contenu 'Cloisonné', le champ '%field%' référence le champ '%uses%' qui n'existe pas. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.correspondances.description": #
+"contenttypes.correspondances.group.english": #
+"contenttypes.correspondances.group.general": #
+"contenttypes.correspondances.group.meta": #
+"contenttypes.correspondances.name.plural": # "Correspondances"
+"contenttypes.correspondances.name.singular": # "Correspondance"
+"contenttypes.correspondances.text.actions-all": # "Actions pour les Correspondances"
+"contenttypes.correspondances.text.actions-one": # "Actions pour ce(tte) Correspondance"
+"contenttypes.correspondances.text.created": # "Ce(tte) Correspondance a été créé(e)"
+"contenttypes.correspondances.text.delete": # "Supprimer le/la Correspondance"
+"contenttypes.correspondances.text.duplicate": # "Dupliquer le/la Correspondance"
+"contenttypes.correspondances.text.duplicated-finalize": # "Le contenu a été dupliqué. CLiquer sur 'Enregistrer le/la Correspondance' pour finir."
+"contenttypes.correspondances.text.edit": # "Modifier le/la Correspondance"
+"contenttypes.correspondances.text.invalid-field": # "Le champ %field% du type de contenu Correspondance est invalide."
+"contenttypes.correspondances.text.last-modified": # "Derniers Correspondances modifiés"
+"contenttypes.correspondances.text.new": # "Nouveau Correspondance"
+"contenttypes.correspondances.text.no-latest": # "Pas de Correspondance récent"
+"contenttypes.correspondances.text.no-proper-type": # "Dans le type de contenu 'Correspondance', le champ '%field%' a pour type '%type%' qui n'est pas un type de champ autorisé. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.correspondances.text.no-recent": # "No recent Correspondance."
+"contenttypes.correspondances.text.none-available": # "Aucun(e) Correspondance disponible"
+"contenttypes.correspondances.text.not-existing": # "Le/la Correspondance que vous recherchez n'existe pas. Il/elle a été soit supprimé(e) soit n'a jamais existé."
+"contenttypes.correspondances.text.not-saved-yet": # "Ce(tte) Correspondance n'a pas encore été enregistré(e)."
+"contenttypes.correspondances.text.overview": # "Vue d'ensemble des Correspondances"
+"contenttypes.correspondances.text.publish": # "Publier le/la Correspondance"
+"contenttypes.correspondances.text.recent": # "Correspondances récent(e)s"
+"contenttypes.correspondances.text.recent-changes-one": # "Changements récents sur ce(tte) Correspondance"
+"contenttypes.correspondances.text.recently-edited": # "Derniers Correspondances modifiés"
+"contenttypes.correspondances.text.reserved-name": # "Le champ '%field' est défini pour le type de contenu 'Correspondance' : ce nom est réservé par le système. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.correspondances.text.save": # "Enregistrer le/la Correspondance"
+"contenttypes.correspondances.text.saved-changes": # "Les modifications de ce(tte) Correspondance ont été enregistrées."
+"contenttypes.correspondances.text.saved-new": # "Le nouveau/la nouvelle Correspondance a été enregistré(e)."
+"contenttypes.correspondances.text.saving-impossible": # "Impossible d'enregistrer le/la Correspondance."
+"contenttypes.correspondances.text.show-more": # "Plus de Correspondances"
+"contenttypes.correspondances.text.view": # "Afficher les Correspondances"
+"contenttypes.correspondances.text.wrong-use-field": # "Dans le type de contenu 'Correspondance', le champ '%field%' référence le champ '%uses%' qui n'existe pas. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.editions.description": #
+"contenttypes.editions.group.english": #
+"contenttypes.editions.group.general": #
+"contenttypes.editions.group.meta": #
+"contenttypes.editions.name.plural": # "Editions"
+"contenttypes.editions.name.singular": # "Edition"
+"contenttypes.editions.text.actions-all": # "Actions pour les Editions"
+"contenttypes.editions.text.actions-one": # "Actions pour ce(tte) Edition"
+"contenttypes.editions.text.created": # "Ce(tte) Edition a été créé(e)"
+"contenttypes.editions.text.delete": # "Supprimer le/la Edition"
+"contenttypes.editions.text.duplicate": # "Dupliquer le/la Edition"
+"contenttypes.editions.text.duplicated-finalize": # "Le contenu a été dupliqué. CLiquer sur 'Enregistrer le/la Edition' pour finir."
+"contenttypes.editions.text.edit": # "Modifier le/la Edition"
+"contenttypes.editions.text.invalid-field": # "Le champ %field% du type de contenu Edition est invalide."
+"contenttypes.editions.text.last-modified": # "Derniers Editions modifiés"
+"contenttypes.editions.text.new": # "Nouveau Edition"
+"contenttypes.editions.text.no-latest": # "Pas de Edition récent"
+"contenttypes.editions.text.no-proper-type": # "Dans le type de contenu 'Edition', le champ '%field%' a pour type '%type%' qui n'est pas un type de champ autorisé. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.editions.text.no-recent": # "No recent Edition."
+"contenttypes.editions.text.none-available": # "Aucun(e) Edition disponible"
+"contenttypes.editions.text.not-existing": # "Le/la Edition que vous recherchez n'existe pas. Il/elle a été soit supprimé(e) soit n'a jamais existé."
+"contenttypes.editions.text.not-saved-yet": # "Ce(tte) Edition n'a pas encore été enregistré(e)."
+"contenttypes.editions.text.overview": # "Vue d'ensemble des Editions"
+"contenttypes.editions.text.publish": # "Publier le/la Edition"
+"contenttypes.editions.text.recent": # "Editions récent(e)s"
+"contenttypes.editions.text.recent-changes-one": # "Changements récents sur ce(tte) Edition"
+"contenttypes.editions.text.recently-edited": # "Derniers Editions modifiés"
+"contenttypes.editions.text.reserved-name": # "Le champ '%field' est défini pour le type de contenu 'Edition' : ce nom est réservé par le système. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.editions.text.save": # "Enregistrer le/la Edition"
+"contenttypes.editions.text.saved-changes": # "Les modifications de ce(tte) Edition ont été enregistrées."
+"contenttypes.editions.text.saved-new": # "Le nouveau/la nouvelle Edition a été enregistré(e)."
+"contenttypes.editions.text.saving-impossible": # "Impossible d'enregistrer le/la Edition."
+"contenttypes.editions.text.show-more": # "Plus de Editions"
+"contenttypes.editions.text.view": # "Afficher les Editions"
+"contenttypes.editions.text.wrong-use-field": # "Dans le type de contenu 'Edition', le champ '%field%' référence le champ '%uses%' qui n'existe pas. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.pieces-uniques.text.actions-all": # "Actions pour les Pièces uniques"
+"contenttypes.pieces-uniques.text.actions-one": # "Actions pour ce(tte) Pièce unique"
+"contenttypes.pieces-uniques.text.created": # "Ce(tte) Pièce unique a été créé(e)"
+"contenttypes.pieces-uniques.text.delete": # "Supprimer le/la Pièce unique"
+"contenttypes.pieces-uniques.text.duplicate": # "Dupliquer le/la Pièce unique"
+"contenttypes.pieces-uniques.text.duplicated-finalize": # "Le contenu a été dupliqué. CLiquer sur 'Enregistrer le/la Pièce unique' pour finir."
+"contenttypes.pieces-uniques.text.edit": # "Modifier le/la Pièce unique"
+"contenttypes.pieces-uniques.text.invalid-field": # "Le champ %field% du type de contenu Pièce unique est invalide."
+"contenttypes.pieces-uniques.text.last-modified": # "Derniers Pièces uniques modifiés"
+"contenttypes.pieces-uniques.text.new": # "Nouveau Pièce unique"
+"contenttypes.pieces-uniques.text.no-latest": # "Pas de Pièce unique récent"
+"contenttypes.pieces-uniques.text.no-proper-type": # "Dans le type de contenu 'Pièce unique', le champ '%field%' a pour type '%type%' qui n'est pas un type de champ autorisé. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.pieces-uniques.text.no-recent": # "No recent Pièce unique."
+"contenttypes.pieces-uniques.text.none-available": # "Aucun(e) Pièce unique disponible"
+"contenttypes.pieces-uniques.text.not-existing": # "Le/la Pièce unique que vous recherchez n'existe pas. Il/elle a été soit supprimé(e) soit n'a jamais existé."
+"contenttypes.pieces-uniques.text.not-saved-yet": # "Ce(tte) Pièce unique n'a pas encore été enregistré(e)."
+"contenttypes.pieces-uniques.text.overview": # "Vue d'ensemble des Pièces uniques"
+"contenttypes.pieces-uniques.text.publish": # "Publier le/la Pièce unique"
+"contenttypes.pieces-uniques.text.recent": # "Pièces uniques récent(e)s"
+"contenttypes.pieces-uniques.text.recent-changes-one": # "Changements récents sur ce(tte) Pièce unique"
+"contenttypes.pieces-uniques.text.recently-edited": # "Derniers Pièces uniques modifiés"
+"contenttypes.pieces-uniques.text.reserved-name": # "Le champ '%field' est défini pour le type de contenu 'Pièce unique' : ce nom est réservé par le système. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.pieces-uniques.text.save": # "Enregistrer le/la Pièce unique"
+"contenttypes.pieces-uniques.text.saved-changes": # "Les modifications de ce(tte) Pièce unique ont été enregistrées."
+"contenttypes.pieces-uniques.text.saved-new": # "Le nouveau/la nouvelle Pièce unique a été enregistré(e)."
+"contenttypes.pieces-uniques.text.saving-impossible": # "Impossible d'enregistrer le/la Pièce unique."
+"contenttypes.pieces-uniques.text.show-more": # "Plus de Pièces uniques"
+"contenttypes.pieces-uniques.text.view": # "Afficher les Pièces uniques"
+"contenttypes.pieces-uniques.text.wrong-use-field": # "Dans le type de contenu 'Pièce unique', le champ '%field%' référence le champ '%uses%' qui n'existe pas. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.piecesuniques.description": #
+"contenttypes.piecesuniques.group.english": #
+"contenttypes.piecesuniques.group.general": #
+"contenttypes.piecesuniques.group.meta": #
+"contenttypes.piecesuniques.name.plural": # "Pièces uniques"
+"contenttypes.piecesuniques.name.singular": # "Pièce unique"
+"contenttypes.shop.description": #
+"contenttypes.shop.group.english": #
+"contenttypes.shop.group.meta": #
+"contenttypes.shop.group.text": #
+"contenttypes.shop.name.plural": # "Produits"
+"contenttypes.shop.name.singular": # "Produit"
+"contenttypes.shop.text.actions-all": # "Actions pour les Produits"
+"contenttypes.shop.text.actions-one": # "Actions pour ce(tte) Produit"
+"contenttypes.shop.text.created": # "Ce(tte) Produit a été créé(e)"
+"contenttypes.shop.text.delete": # "Supprimer le/la Produit"
+"contenttypes.shop.text.duplicate": # "Dupliquer le/la Produit"
+"contenttypes.shop.text.duplicated-finalize": # "Le contenu a été dupliqué. CLiquer sur 'Enregistrer le/la Produit' pour finir."
+"contenttypes.shop.text.edit": # "Modifier le/la Produit"
+"contenttypes.shop.text.invalid-field": # "Le champ %field% du type de contenu Produit est invalide."
+"contenttypes.shop.text.last-modified": # "Derniers Produits modifiés"
+"contenttypes.shop.text.new": # "Nouveau Produit"
+"contenttypes.shop.text.no-latest": # "Pas de Produit récent"
+"contenttypes.shop.text.no-proper-type": # "Dans le type de contenu 'Produit', le champ '%field%' a pour type '%type%' qui n'est pas un type de champ autorisé. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.shop.text.no-recent": # "No recent Produit."
+"contenttypes.shop.text.none-available": # "Aucun(e) Produit disponible"
+"contenttypes.shop.text.not-existing": # "Le/la Produit que vous recherchez n'existe pas. Il/elle a été soit supprimé(e) soit n'a jamais existé."
+"contenttypes.shop.text.not-saved-yet": # "Ce(tte) Produit n'a pas encore été enregistré(e)."
+"contenttypes.shop.text.overview": # "Vue d'ensemble des Produits"
+"contenttypes.shop.text.publish": # "Publier le/la Produit"
+"contenttypes.shop.text.recent": # "Produits récent(e)s"
+"contenttypes.shop.text.recent-changes-one": # "Changements récents sur ce(tte) Produit"
+"contenttypes.shop.text.recently-edited": # "Derniers Produits modifiés"
+"contenttypes.shop.text.reserved-name": # "Le champ '%field' est défini pour le type de contenu 'Produit' : ce nom est réservé par le système. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+"contenttypes.shop.text.save": # "Enregistrer le/la Produit"
+"contenttypes.shop.text.saved-changes": # "Les modifications de ce(tte) Produit ont été enregistrées."
+"contenttypes.shop.text.saved-new": # "Le nouveau/la nouvelle Produit a été enregistré(e)."
+"contenttypes.shop.text.saving-impossible": # "Impossible d'enregistrer le/la Produit."
+"contenttypes.shop.text.show-more": # "Plus de Produits"
+"contenttypes.shop.text.view": # "Afficher les Produits"
+"contenttypes.shop.text.wrong-use-field": # "Dans le type de contenu 'Produit', le champ '%field%' référence le champ '%uses%' qui n'existe pas. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+
+#--- 80 keyword based translations --------------------------------------------
+
+contenttypes:
+    carnets-voyage:
+        text:
+            actions-all: "Actions pour les Carnets de voyage"
+            actions-one: "Actions pour ce carnet de voyage"
+            created: "Ce carnet de voyage a été créé"
+            delete: "Supprimer le carnet de voyage"
+            duplicate: "Dupliquer le carnet de voyage"
+            duplicated-finalize: "Le contenu a été dupliqué. CLiquer sur 'Enregistrer le carnet de voyage' pour finir."
+            edit: "Modifier le carnet de voyage"
+            invalid-field: "Le champ %field% du type de contenu Carnet de voyage est invalide."
+            last-modified: "Derniers Carnets de voyage modifiés"
+            new: "Nouveau Carnet de voyage"
+            no-latest: "Pas de Carnet de voyage récent"
+            no-proper-type: "Dans le type de contenu 'Carnet de voyage', le champ '%field%' a pour type '%type%' qui n'est pas un type de champ autorisé. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+            no-recent: "Pas de Carnet de voyage récent."
+            none-available: "Aucun Carnet de voyage disponible"
+            not-existing: "Le Carnet de voyage que vous recherchez n'existe pas. Il a été soit supprimé soit n'a jamais existé."
+            not-saved-yet: "Ce Carnet de voyage n'a pas encore été enregistré."
+            overview: "Vue d'ensemble des Carnets de voyage"
+            publish: "Publier le Carnet de voyage"
+            recent: "Carnets de voyage récents"
+            recent-changes-one: "Changements récents sur ce Carnet de voyage"
+            recently-edited: "Derniers Carnets de voyage modifiés"
+            reserved-name: "Le champ '%field' est défini pour le type de contenu 'Carnet de voyage' : ce nom est réservé par le système. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+            save: "Enregistrer le Carnet de voyage"
+            saved-changes: "Les modifications de ce Carnet de voyage ont été enregistrées."
+            saved-new: "Le nouveau Carnet de voyage a été enregistré."
+            saving-impossible: "Impossible d'enregistrer le Carnet de voyage."
+            show-more: "Plus de Carnets de voyage"
+            view: "Afficher les Carnets de voyage"
+            wrong-use-field: "Dans le type de contenu 'Carnet de voyage', le champ '%field%' référence le champ '%uses%' qui n'existe pas. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+    carnetsvoyage:
+        name:
+            plural: "Carnets de voyage"
+            singular: "Carnet de voyage"
+    cloisonnes:
+        name:
+            plural: "Cloisonnés"
+            singular: "Cloisonné"
+        text:
+            actions-all: "Actions pour les Cloisonnés"
+            actions-one: "Actions pour ce Cloisonné"
+            created: "Ce Cloisonné a été créé"
+            delete: "Supprimer le Cloisonné"
+            duplicate: "Dupliquer le Cloisonné"
+            duplicated-finalize: "Le contenu a été dupliqué. Cliquer sur 'Enregistrer le Cloisonné' pour finir."
+            edit: "Modifier le Cloisonné"
+            invalid-field: "Le champ %field% du type de contenu Cloisonné est invalide."
+            last-modified: "Derniers Cloisonnés modifiés"
+            new: "Nouveau Cloisonné"
+            no-latest: "Pas de Cloisonné récent"
+            no-proper-type: "Dans le type de contenu 'Cloisonné', le champ '%field%' a pour type '%type%' qui n'est pas un type de champ autorisé. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+            no-recent: "No recent Cloisonné."
+    entries:
+        description: "Le type de contenu **Billet** peut être utilisé pour des _'actualités'_ ou des _'post de blog'_. Il possède une accroche qui peut être affichée dans les pages de listes ainsi que des champs image et vidéo (optionnels) La définition de ce type de contenu est stockée dans le fichier `contenttypes.yml` situé dans le répertoire `app/config/`. Ce fichier peut être modifié manuellement ou par l'élément 'Configuration'  » 'Types de contenu' dans le menu latéral."
+        group:
+            content: "Contenu"
+            media: "Médias"
+        name:
+            plural: "Billets"
+            singular: "Billet"
+        text:
+            actions-all: "Actions sur les billets"
+            actions-one: "Actions du billet"
+            created: "Ce billet a été créé"
+            delete: "Supprimer le billet"
+            duplicate: "Dupliquer le billet"
+            duplicated-finalize: "Le billet a été dupliqué. Cliquer sur 'Enregistrer' pour finir."
+            edit: "Modifier le billet"
+            invalid-field: "Impossible de définir le champ %field% pour le billet : champ invalide"
+            last-modified: "Derniers billets modifiés"
+            new: "Nouveau billet"
+            no-latest: "Aucun billet"
+            no-proper-type: "Dans le type de contenu 'Billet', le champ '%field%' a pour type '%type%' qui n'est pas un type de champ autorisé. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+            no-recent: "Aucun billet récent"
+            none-available: "Aucun billet disponible"
+            not-existing: "Le billet que vous recherchez n'existe pas. Il a été soit supprimé soit n'a jamais existé."
+            not-saved-yet: "Ce billet n'a pas encore été enregistré."
+            overview: "Aperçu des billets"
+            publish: "Publier le billet"
+            recent: "Billets récents"
+            recent-changes-one: "Changements récents sur ce billet"
+            recently-edited: "Derniers billets modifiés"
+            reserved-name: "Le champ '%field' est défini pour le type de contenu 'Billet' : ce nom est réservé par le système. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."
+            save: "Enregistrer"
+            saved-changes: "Les modifications de ce billet ont été enregistrées."
+            saved-new: "Le nouveau billet a été enregistré."
+            saving-impossible: "Impossible d'enregistrer le billet."
+            show-more: "Plus de billets"
+            view: "Afficher les billets"
+            wrong-use-field: "Dans le type de contenu 'Billet', le champ '%field%' référence le champ '%uses%' qui n'existe pas. Veuillez modifier le fichier contenttypes.yml pour corriger cette erreur."

@@ -1,0 +1,65 @@
+{% set description = 'description_'~app.request.locale %}
+{% set seo = { 'title' : 'About' } %}
+
+{% include 'include/header.twig' with {'class_content': 'about'} %}
+
+<div class="summary">
+
+    <p><b class="o"></b>{{ __('Journey') }}</p>
+    <a class="spot_points" href="press">{{ __('Press') }}</a>
+
+</div>
+
+<div class="content">
+    {% setcontent about = 'page/2' %}
+
+    {% if about[description] is defined and about[description] is not empty %}
+        <div class="une">
+            <div class="left"></div>
+            <div class="right"></div>
+            {{ about[description] }}
+        </div>
+    {% endif %}
+
+    {% setcontent pieces = 'page/3' %}
+
+    {% if pieces[description] is defined and pieces[description] is not empty %}
+        <div class="pieces">
+            <div class="left"></div>
+            <div class="right"></div>
+            {{ pieces[description] }}
+        </div>
+    {% endif %}
+
+    {% setcontent dessins = 'page/4' %}
+
+    {% if dessins[description] is defined and dessins[description] is not empty %}
+        <div class="dessins">
+            <div class="left"></div>
+            <div class="right"></div>
+            {{ dessins[description] }}
+        </div>
+    {% endif %}
+
+    {% setcontent editions = 'page/5' %}
+
+    {% if editions[description] is defined and editions[description] is not empty %}
+        <div class="editions">
+            <div class="left"></div>
+            <div class="right"></div>
+            {{ editions[description] }}
+        </div>
+    {% endif %}
+
+    {% setcontent expositions = 'page/6' %}
+
+    {% if expositions[description] is defined and expositions[description] is not empty %}
+        <div class="expositions">
+            <div class="left"></div>
+            <div class="right"></div>
+            {{ expositions[description] }}
+        </div>
+    {% endif %}
+</div>
+
+{% include 'include/footer.twig' %}

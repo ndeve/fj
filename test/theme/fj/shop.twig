@@ -1,0 +1,24 @@
+{% set seo = { 'title' : 'Shop' } %}
+
+{% include 'include/header.twig' with {'class_content': 'shop', 'ct':records|first.contenttype.slug} %}
+
+<a href="./shop/how" class="item txt txt2">
+    <div>
+        <img src="{{ paths.root }}theme/fj/images/c5.jpg"/>
+        <span>{{ __('contenttypes.shop.how') }}</span>
+    </div>
+</a>
+
+{% setcontent records = 'shop' where { categoriesshop: 'cloisonnes' } %}
+{% include 'shop_cat.twig' with { 'cat_url': 'shop/c/cloisonnes', 'cat_title':__('contenttypes.shop.Cloisonnes')} %}
+
+{% setcontent records = 'shop' where { categoriesshop: 'porcelaine' } %}
+{% include 'shop_cat.twig' with { 'cat_url': 'shop/c/porcelain', 'cat_title':__('contenttypes.shop.Porcelain')} %}
+
+{% setcontent records = 'shop' where { categoriesshop: 'timbres' } %}
+{% include 'shop_cat.twig' with { 'cat_url': 'shop/c/timbres', 'cat_title':__('contenttypes.shop.Stamps')} %}
+
+{% setcontent records = 'shop' where { categoriesshop: 'textiles' } %}
+{% include 'shop_cat.twig' with { 'cat_url': 'shop/c/textiles', 'cat_title':__('contenttypes.shop.Textiles')} %}
+
+{% include 'include/footer.twig' %}

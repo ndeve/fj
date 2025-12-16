@@ -1,0 +1,62 @@
+{% set ct = app.request.attributes.get('contenttypeslug') %}
+{% set title = 'title_'~app.request.locale %}
+{% set description = 'description_'~app.request.locale %}
+
+
+{% include 'include/header.twig'  with {'diapo': '1', 'ct':ct} %}
+
+<div class="summary">
+
+
+    {% if ct == 'cloisonnes' and app.request.attributes.get('artisans') %}
+
+        <p><b class="o"></b>{{ __('contenttypes.artisans.title') }}</p>
+        <a class="spot_points" href="../cloisonnes">{{ __('contenttypes.cloisonnes.return') }}</a>
+
+    {% else %}
+        <p><b class="o"></b>{{ __('contenttypes.'~ records|first.contenttype.slug ~'.title') }}</p>
+
+        {% if ct =='cloisonnes' %}
+            <a class="spot_points" href="cloisonnes/artisans">{{ __('contenttypes.artisans.title') }}</a>
+            <a class="spot_points" href="shop/c/cloisonnes">{{ __('contenttypes.catalogue.title') }}</a>
+        {% elseif ct =='press' %}
+            <a class="spot_points" href="a-propos">{{ __('Journey') }}</a>
+        {% endif %}
+
+    {% endif %}
+
+
+</div>
+
+<div id="picture">
+    <div class="owl-carousel">
+
+    {% for record in records if record.artisans == app.request.attributes.get('artisans') %}
+        <div class="item">
+            {% if record.image!="" %}
+                <img src="{{ imageinfo(record.image).url }}" alt="{{ record.title }}" />
+            {% endif %}
+
+            <div class="caption">
+                {% if record[description] != '' %}
+                    {{ record[description] }}
+                {% endif %}
+            </div>
+        </div>
+
+    {% else %}
+
+    {% endfor %}
+
+    </div>
+</div>
+
+<script src="{{ paths.theme }}javascripts/jquery-1.9.1.min.js"></script>
+<script src="{{ paths.theme }}javascripts/owl-carousel/owl.carousel.js"></script>
+<script>
+$(document).ready(function () {
+    $('.owl-carousel').owlCarousel({        navigation: true, slideSpeed: 300, paginationSpeed: 400, singleItem: true, navigationText: [ '', '' ]    });
+});
+</script>
+
+{% include 'include/footer.twig' %}

@@ -1,0 +1,13 @@
+{% set seo = { 'title' : 'Contact' } %}
+
+{% include 'include/header.twig' with {'class_content': 'about'} %}
+
+<div class="content">
+    <div class="contact">
+        <div class="left"></div>
+        <h2>contact</h2>
+    {{ simpleform('contact') }}
+    </div>
+</div>
+
+{% include 'include/footer.twig' %}

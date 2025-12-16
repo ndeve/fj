@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Fabienne Jouvin Designer</title>
+    <meta name="Description"
+          content="Fabienne Jouvin designer s'inspire de ses carnets de voyage pour créer des pièces uniques et des collections éditées : cloisonné, porcelaine, arts de la table, textile, illustration, peinture en décor"/>
+    <meta name="Keywords"
+          content="cloisonne, porcelaine, porcelain, design, designer, textile, design textile, illustration, peintre en decor, carnets de voyage, pieces uniques sur commande, timbres, correspondance, arts de la table, deesin ,galerie Teo Leo, sketchbooks, drawing, painting in decoration, peintre en decor, portraits "/>
+    <!--#include virtual="include/head.html"-->
+</head>
+
+<body>
+
+    <header>
+        <a href="/">fabienne jouvin</a>
+        <div><img src="photos/spot.jpg" width="203" height="114"/></div>
+    </header>
+
+    <table width="1741" height="553" border="0" align="center">
+
+    <tr>
+
+        <td width="1592" height="394"><p class="Style19">site en construction</p>
+
+            <p class="Style27">website in progress </p></td>
+
+        <td width="133">
+            <div id="ejs_photo_box">
+
+                <div align="right"></div>
+
+            </div>
+
+            <SCRIPT LANGUAGE=JavaScript>
+
+                ejs_photo = new Array;
+
+                ejs_photo[0] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin101.jpg';
+
+                ejs_photo[1] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin102.jpg';
+
+                ejs_photo[2] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin103.jpg';
+
+                ejs_photo[3] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin104.jpg';
+
+                ejs_photo[4] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin105.jpg';
+
+                ejs_photo[5] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin106.jpg';
+
+                ejs_photo[6] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin107.jpg';
+
+                ejs_photo[7] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin108.jpg';
+
+                ejs_photo[8] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin109.jpg';
+
+                ejs_photo[9] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin110.jpg';
+
+                ejs_photo[10] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin111.jpg';
+
+                ejs_photo[11] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin112.jpg';
+
+                ejs_photo[12] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin113.jpg';
+
+                ejs_photo[13] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin114.jpg';
+
+                ejs_photo[14] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin115.jpg';
+
+                ejs_photo[15] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin116.jpg';
+
+                ejs_photo[16] = 'http://www.fabiennejouvin.com/photos/fabiennejouvin117.jpg';
+
+
+                function ejs_aff_photos(num) {
+
+                    if (document.getElementById) {
+
+                        ejs_fin = "";
+
+                        if (num != 0)
+
+                            ejs_fin += "<A HREF=# onClick='ejs_aff_photos(" + (num - 1) + ");return(false)'><< </A>";
+
+                        if (num != (ejs_photo.length - 1))
+
+                            ejs_fin += "<A HREF=# onClick='ejs_aff_photos(" + (num + 1) + ");return(false)'> >></A>";
+
+                        document.getElementById("ejs_photo_box").innerHTML = "<CENTER><IMG SRC='" + ejs_photo[num] + "' BORDER=0><BR>" + ejs_fin + "</CENTER>";
+
+                    }
+
+                }
+
+                window.onload = new Function("ejs_aff_photos(0)")
+
+            </script>
+        </td>
+
+    </tr>
+
+</table>
+
+<!--#include virtual="include/footer.html"-->
+
+</body>
+</html>

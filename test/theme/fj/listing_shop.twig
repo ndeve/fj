@@ -1,0 +1,61 @@
+{% include 'include/header.twig' with {'diapo': '1', 'ct':records|first.contenttype.slug} %}
+
+<div class="owl-carousel">
+{% for record in records %}
+
+    <div class="shop_item">
+
+        {% set description = 'description_'~app.request.locale %}
+
+        {% if record.image %}
+            <div class="picture">
+                <img src="{{ imageinfo(record.image).url }}" alt="{{ record.title }}" />
+            </div>
+        {% endif %}
+
+        {% if record.image_2 %}
+            <div class="picture_2">
+                <img src="{{ imageinfo(record.image_2).url }}" />
+            </div>
+        {% endif %}
+
+        <div class="description">
+            <h1>{% if record[title] != '' %}{{ record[title] }}{% else %}{{ record.title }}{% endif %}</h1>
+
+            <div class="text">{% if record[description] != '' %}{{ record[description] }}{% else %}{{ record.description_fr }}{% endif %}</div>
+
+            {% if record.diameter or record.height %}
+                <div class="dimension">
+                    {% if record.diameter %}
+                        {{ __('Diamètre') }} {{ record.diameter }} cm
+                    {% endif %}
+
+                    {% if record.height %}
+                        {% if record.diameter %}x{% endif %}
+                        {{ __('Hauteur') }} {{ record.height }} cm
+                    {% endif %}
+
+                </div>
+            {% endif %}
+
+            {% if record.price %}
+                <div class="price">
+                    {{ __('Prix public') }} : {{ record.price }} €
+                </div>
+            {% endif %}
+        </div>
+    </div>
+{% else %}
+
+{% endfor %}
+</div>
+
+<script src="{{ paths.theme }}javascripts/jquery-1.9.1.min.js"></script>
+<script src="{{ paths.theme }}javascripts/owl-carousel/owl.carousel.js"></script>
+<script>
+$(document).ready(function () {
+    $('.owl-carousel').owlCarousel({        navigation: true, slideSpeed: 300, paginationSpeed: 400, singleItem: true, navigationText: [ '', '' ]    });
+});
+</script>
+
+{% include 'include/footer.twig' %}

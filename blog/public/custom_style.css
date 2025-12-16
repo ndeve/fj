@@ -1,0 +1,169 @@
+body {margin:0px;}
+.clear {clear:both;height:0px;font-size:0px;}
+#page {
+margin:0px auto 0px auto;
+width:1000px;
+}
+#top, #wrapper, #footer {
+margin:0px auto 0px auto;width:898px;
+}
+
+#menu, #menu2 {
+margin: 2px 0px 20px -10px;display:block;padding: 0px 0px 10px 0px;
+}
+#menu {
+position:absolute;margin-left:100px;
+}
+#menu li, #menu2 li {
+display:inline-block;float:left;text-align:center;
+margin-right: 10px;
+}
+#menu a, #menu2 a {
+color: #A16A34;
+display:block;
+line-height:12px;
+font: normal 16px  Century Gothic, Verdana, Arial;
+text-decoration:none;
+}
+#menu a.b, #menu2 a.b {
+color: #615050;
+font: italic 16px  Century Gothic, Verdana, Arial;
+text-decoration:none;
+}
+
+#content {
+border-top: 1px dashed #D59D37;
+padding-top:15px;
+margin-top:35px;
+}
+#navlinks a,#footer, #footer a, a.feed {
+color: #666666;
+font: normal 11px Arial, Verdana;
+text-align:center;
+}
+#navlinks a:hover,#footer a:hover, .post-info a:hover {text-decoration:none;}
+#main{
+background: url(http://www.fabiennejouvin.com/images/background.gif) top left no-repeat;
+float:left;
+padding-left:60px;
+width:540px;
+}
+#sidebar {float:right;width:238px;}
+#top h1,#top h1 * {
+color: #B58327;
+font: normal 28px Century Gothic, Verdana, Arial;
+margin:0px;padding:0px;
+text-decoration:none;
+}
+h2.post-title, h2.post-title a, #content-info h2 {
+color: #3C3C3C;
+font: bold 18px Century Gothic, Arial, Verdana;
+margin:0px;
+}
+.content-inner h3 {
+color: #3C3C3C;
+font: bold 16px Century Gothic, Arial, Verdana;
+margin:0px;
+}
+.content-inner li,  .content-inner li * {
+color: #3C3C3C;
+font: normal 12px Arial, Verdana;
+margin:0px;
+}
+h2.post-title a {text-decoration: none;}
+h2.post-title a:hover {
+color: #666666;
+text-decoration: underline;
+}
+.post-info, .post-info a {
+color: #666666;
+font: normal 12px Arial, Verdana;
+margin:2px 0px 0px 0px;
+padding:0px;
+}
+.post-content {
+color: #3C3C3C;
+font: normal 12px Arial, Verdana;
+margin:2px 0px 0px 0px;
+padding:0px;
+}
+.post-content a {
+color: #B58327;
+text-decoration:underline;
+}
+.post-content a:hover {
+color:#D59D37;
+text-decoration:none;
+}
+
+.post-info-co {
+color:#D59D37;
+border-bottom: 1px dashed #D59D37;
+padding-bottom: 15px;
+text-align:right;
+}
+.post-content {
+border-bottom: 1px dashed #D59D37;
+padding-bottom: 15px;
+}
+.post-info-co a {
+color:#D59D37;
+font: normal 12px Arial, Verdana;
+}
+.post-info-co a:hover,#sidebar a:hover {
+color:#B58327;
+text-decoration:none;
+}
+#footer {
+clear:both;
+}
+#sidebar, #sidebar a {
+color:#D59D37;
+font: normal 12px Arial, Verdana;
+}
+#sidebar h2 {
+color: #B58327;
+font: bold 18px Century Gothic, Arial, Verdana;
+margin:10px 0px 0px 0px;padding:0px;
+}
+fieldset, form {
+border: 0px;margin:0px;padding:0px;
+}
+#sidebar #q {
+border: 1px solid #B58327;
+font: bold 12px Arial, Verdana;
+padding: 2px;
+width:160px;
+}
+#sidebar .submit {
+background: #B58327;
+border: 0px;
+color:#ffffff;
+cursor: pointer;
+font: bold 12px Arial, Verdana;
+-moz-border-radius:3px;
+padding: 2px 6px 2px 6px;
+}
+#comment-form h3 {
+color: #B58327;
+font: bold 16px Century Gothic, Arial, Verdana;
+}
+.field, .remember {
+color:#433f3f;
+font: normal 12px Arial, Verdana;
+}
+.field label {
+float: left;width:150px;
+}
+.preview, .submit {
+background: #B58327;
+border: 0px;
+color:#ffffff;
+cursor: pointer;
+font: bold 12px Arial, Verdana;
+-moz-border-radius:3px;
+padding: 5px 15px 5px 15px;
+}
+#sidebar ul, #sidebar li {
+list-style-type: none;margin:0px;padding:0px;
+}

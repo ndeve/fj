@@ -1,0 +1,39 @@
+# This file defines the different types of taxonomies in Bolt. See the
+# documentation for details: http://docs.bolt.cm/taxonomies#taxonomies
+
+tags:
+    slug: tags
+    singular_slug: tag
+    behaves_like: tags
+    postfix: "Add some freeform tags. Start a new tag by typing a comma or space."
+    allow_spaces: false
+    #listing_template: tag-listing.twig #custom template
+
+chapters:
+    slug: chapters
+    singular_slug: chapter
+    behaves_like: grouping
+    options: { cloisonnes: "cloisonnes", piecesuniques: "Pieces uniques" }
+    has_sortorder: true
+
+categories:
+    name: Categories
+    slug: categories
+    singular_name: Category
+    singular_slug: category
+    behaves_like: categories
+    multiple: true
+    options: [ news, events, movies, music, books, life, love, fun ]
+
+categoriesshop:
+    name: Categories
+    slug: categoriesshop
+    singular_name: Category
+    singular_slug: categoryshop
+    behaves_like: categories
+    multiple: true
+    options: { cloisonnes: "cloisonnés", porcelaine: "porcelaine", timbres: "timbres", textiles: "textiles" }
+    listing_template: listing_shop.twig #custom template
+    listing_records: 100
+    # autocomplete: false
+    # height: 10em

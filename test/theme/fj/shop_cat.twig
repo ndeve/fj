@@ -1,0 +1,23 @@
+<a href="{{ cat_url }}" class="item txt">
+    <div>
+        <img src="{{ paths.root }}theme/fj/images/c5.jpg"/>
+        <span>{{ cat_title }}</span>
+    </div>
+</a>
+
+{% for record in records %}
+
+    <a href="{{ record.link }}" class="item {% if record.stock == 0 %} nostock{% endif %}">
+        <div>
+        {% if record.image_3 %}
+            <img src="{{ thumbnail(record.image_3, 160, 160) }}" alt="{{ record.title }}" />
+        {% elseif record.image  %}
+            <img src="{{ thumbnail(record.image, 160, 160) }}" alt="{{ record.title }}" />
+        {% endif %}
+        <span class="caption">{{ record.title }}{% if record.price > 0 %} <i>{{ record.price }}&nbsp;€</i>{% endif %}</span>
+        </div>
+    </a>
+
+{% endfor %}
+
+<div class="clearfix"></div>
